@@ -2,13 +2,13 @@
 En esta wiki se encuentra una explicación de todos los contenidos y entregables que hacen parte del proyecto de ISIS 3301 - Inteligencia de Negocios  
 ## Miembros:
 * Martín Santiago Galván Castro - 201911013  
-*Juan Sebastian Nuñez Cortez - 202021672  
-*Ernesto Carlos Perez Covo - 202112530    
+* Juan Sebastian Nuñez Cortez - 202021672  
+* Ernesto Carlos Perez Covo - 202112530    
 
 ## Lista de entregables:  
-*Notebook en el que se trabajo: Se puede encontrar en el repositorio del código, identificado con el nombre de `proyecto1etapa1.ipynb`
-*Informe: El informe se puede encontrar en el siguiente link de OneDrive: [Proyecto 1 BI Etapa 1.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ec_perez_uniandes_edu_co/Documents/6to%20Semestre/BI/Proyecto%201%20BI%20-%20Etapa1.docx?d=wa6129e1ad536466ea025fd1ad99c2dc8&csf=1&web=1&e=TzP9Yx). Este informe contiene lo que se pidió en la entrega, en terminos de identificación de problema, negocio, roles y resultados
-*Video de resultados: Se puede encontrar en el siguiente link: **[Imporante poner un link aqui]**
-*Archivo csv con resultados: el archivo csv que etiqueta los textos segun el mejor modelo se encuentra en el repositorio y se llama: `SinEtiquetatest_cat_6716.xlsx`
+* Notebook en el que se trabajo: Se puede encontrar en el repositorio del código, identificado con el nombre de `proyecto1etapa1.ipynb`
+* Informe: El informe se puede encontrar en el siguiente link de OneDrive: [Proyecto 1 BI Etapa 1.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ec_perez_uniandes_edu_co/Documents/6to%20Semestre/BI/Proyecto%201%20BI%20-%20Etapa1.docx?d=wa6129e1ad536466ea025fd1ad99c2dc8&csf=1&web=1&e=TzP9Yx). Este informe contiene lo que se pidió en la entrega, en terminos de identificación de problema, negocio, roles y resultados
+* Video de resultados: Se puede encontrar en el siguiente link: **[Imporante poner un link aqui]**
+* Archivo csv con resultados: el archivo csv que etiqueta los textos segun el mejor modelo se encuentra en el repositorio y se llama: `SinEtiquetatest_cat_6716.xlsx`
 
 Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por `y_data_profiling` del contenido encontrado en `cat_6716.xlsx`
