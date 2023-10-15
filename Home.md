@@ -1,11 +1,11 @@
-#Wiki del proyecto 1 - Grupo 10 **We are Kenough**  
+# Wiki del proyecto 1 - Grupo 10 **We are Kenough**  
 En esta wiki se encuentra una explicación de todos los contenidos y entregables que hacen parte del proyecto de ISIS 3301 - Inteligencia de Negocios  
-##Miembros:
+## Miembros:
 * Martín Santiago Galván Castro - 201911013
 *Juan Sebastian Nuñez Cortez - 202021672
 *Ernesto Carlos Perez Covo - 202112530  
 
-##Lista de entregables:  
+## Lista de entregables:  
 *Notebook en el que se trabajo: Se puede encontrar en el repositorio del código, identificado con el nombre de `proyecto1etapa1.ipynb`
 *Informe: El informe se puede encontrar en el siguiente link de OneDrive: [Proyecto 1 BI Etapa 1.docx](https://uniandes-my.sharepoint.com/:w:/r/personal/ec_perez_uniandes_edu_co/Documents/6to%20Semestre/BI/Proyecto%201%20BI%20-%20Etapa1.docx?d=wa6129e1ad536466ea025fd1ad99c2dc8&csf=1&web=1&e=TzP9Yx). Este informe contiene lo que se pidió en la entrega, en terminos de identificación de problema, negocio, roles y resultados
 *Video de resultados: Se puede encontrar en el siguiente link: **[Imporante poner un link aqui]**
