@@ -12,3 +12,6 @@ En esta wiki se encuentra una explicación de todos los contenidos y entregables
 * Archivo csv con resultados: el archivo csv que etiqueta los textos segun el mejor modelo se encuentra en el repositorio y se llama: `SinEtiquetatest_cat_6716.xlsx`
 
 Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por `y_data_profiling` del contenido encontrado en `cat_6716.xlsx`
+
+### **IMPORTANTE**  
+Si se quiere correr el notebook trabajado. Es importante que se ejecute en un kernel de python 3.8. Esto dado a que la libreria de analisis de texto usada solo funciona con dicha versión. Y adicionalmente, **No modificar ni borrar el archivo de vocabulario.txt**. Este archivo es utilizado para la estematización del los textos. 
