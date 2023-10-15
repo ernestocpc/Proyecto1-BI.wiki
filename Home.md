@@ -14,4 +14,4 @@ En esta wiki se encuentra una explicación de todos los contenidos y entregables
 Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por `y_data_profiling` del contenido encontrado en `cat_6716.xlsx`
 
 ### **IMPORTANTE**  
-Si se quiere correr el notebook trabajado. Es importante que se ejecute en un kernel de python 3.8. Esto dado a que la libreria de analisis de texto usada solo funciona con dicha versión. Y adicionalmente, **No modificar ni borrar el archivo de vocabulario.txt**. Este archivo es utilizado para la estematización del los textos. 
+Si se quiere correr el notebook trabajado, es importante que se ejecute en un kernel de python 3.8. Esto dado a que la libreria de analisis de texto usada solo funciona con dicha versión (ConTexto de Colombia). Ademas, se dejo comentado líneas de código que instalan todas las librerias usadas para el notebook. Una ultima aclaracion: algunos algoritmos hacen búsqueda de hiperparámetros, por lo cual se demoran un poco en ejecutarse (1-2 minutos).
