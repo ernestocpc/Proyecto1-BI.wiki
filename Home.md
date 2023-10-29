@@ -1,4 +1,4 @@
-# Wiki del proyecto 1 - Grupo 10 **We are Kenough**  
+# Wiki del Proyecto 1 - Grupo 10 **We are Kenough**  
 En esta wiki se encuentra una explicación de todos los contenidos y entregables que hacen parte del proyecto de ISIS 3301 - Inteligencia de Negocios  
 ## Miembros:
 * Martín Santiago Galván Castro - 201911013  
