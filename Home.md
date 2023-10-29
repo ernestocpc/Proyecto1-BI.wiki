@@ -15,7 +15,7 @@ Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por
 
 ## Etapa 2 - Lista de entregables:  
 
-`TODO`
+* Informe: [Proyecto 1 BI Etapa 2.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/j_nunezc_uniandes_edu_co/ERXcDM6dTsBNp4Hyq0IGdo8B8x100tLuSqvw85VwnXGPDA?e=iaBs4d)
 
 ## **Importante**  
 ### **Etapa 1**
