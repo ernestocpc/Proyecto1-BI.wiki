@@ -15,7 +15,9 @@ Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por
 
 ## Etapa 2 - Lista de entregables:  
 
-* Informe: El informe con los puntos solicitados se puede encontrar en: [Proyecto 1 BI Etapa 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/j_nunezc_uniandes_edu_co/EVlf-nlbVFhEt2x7YLAogx8BqEGbgjjrT1wtJcDuyr6wHw?e=0bX2GH). Asimismo, su versión en Word:[Proyecto 1 BI Etapa 2.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/j_nunezc_uniandes_edu_co/ERXcDM6dTsBNp4Hyq0IGdo8B8x100tLuSqvw85VwnXGPDA?e=iaBs4d)
+* Informe: El informe con los puntos solicitados se puede encontrar en: [Proyecto 1 BI Etapa 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/j_nunezc_uniandes_edu_co/EVlf-nlbVFhEt2x7YLAogx8BqEGbgjjrT1wtJcDuyr6wHw?e=0bX2GH). Asimismo, su versión en Word: [Proyecto 1 BI Etapa 2.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/j_nunezc_uniandes_edu_co/ERXcDM6dTsBNp4Hyq0IGdo8B8x100tLuSqvw85VwnXGPDA?e=iaBs4d)
+* Video de resultados: Se puede encontrar tanto en el Padlet como en: 
+* Log: Se creo un registro que almacena las entradas y salidas de la aplicación. En este, se guarda el id de la petición, la fecha, el algoritmo utilizado, el texto que se busca clasificar y el resultado de la clasificación. Este log se encuentra en  `Proyecto1-BI/etapa2/back/log.csv`
 
 ## **Importante**  
 ### **Etapa 1**
