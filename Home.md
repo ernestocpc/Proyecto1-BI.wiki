@@ -18,6 +18,7 @@ Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por
 * Informe: El informe con los puntos solicitados se puede encontrar en: [Proyecto 1 BI Etapa 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/j_nunezc_uniandes_edu_co/EVlf-nlbVFhEt2x7YLAogx8BqEGbgjjrT1wtJcDuyr6wHw?e=0bX2GH). Asimismo, su versión en Word: [Proyecto 1 BI Etapa 2.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/j_nunezc_uniandes_edu_co/ERXcDM6dTsBNp4Hyq0IGdo8B8x100tLuSqvw85VwnXGPDA?e=iaBs4d)
 * Video de resultados: Se puede encontrar tanto en el Padlet como en: [Video Youtube Etapa 2](https://youtu.be/LKvgCPPWFR4)
 * Log: Se creo un registro que almacena las entradas y salidas de la aplicación. En este, se guarda el id de la petición, la fecha, el algoritmo utilizado, el texto que se busca clasificar y el resultado de la clasificación. Este log se encuentra en  `Proyecto1-BI/etapa2/back/log.csv`
+* Software desarrollado: Consta de una aplicación Back y una aplicación Front. Se encuentran en el path `Proyecto1-BI/etapa2/`. Revisar la sección *Importante* para correr ambas apps.  
 
 Por otro lado, en el path `Proyecto1-BI/etapa2/back/ejemplo.csv` se encuentra un csv de ejemplo para cuando se busca clasificar una gran cantidad de textos.
 
