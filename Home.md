@@ -19,7 +19,7 @@ Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por
 * Video de resultados: Se puede encontrar tanto en el Padlet como en: [Video Youtube Etapa 2](https://youtu.be/LKvgCPPWFR4)
 * Log: Se creo un registro que almacena las entradas y salidas de la aplicación. En este, se guarda el id de la petición, la fecha, el algoritmo utilizado, el texto que se busca clasificar y el resultado de la clasificación. Este log se encuentra en  `Proyecto1-BI/etapa2/back/log.csv`
 * Software desarrollado: Consta de una aplicación Back y una aplicación Front. Se encuentran en el path `Proyecto1-BI/etapa2/`. Revisar la sección **Importante**(abajo) para correr ambas apps.  
-* Conjunto de datos resultado de fase de entendimiento y preparación de los datos: Se usa el mismo conjunto de datos entregado por el cliente en la etapa 1. Este se puede encontrar en el notebook `proyecto1etapa1.ipynb` de la `etapa1`. Se uso el 80% de los datos para entrenar los algoritmos, mientras que el 20% restante se uso para testing.
+* Conjunto de datos resultado de fase de entendimiento y preparación de los datos: Se usa el mismo conjunto de datos entregado por el cliente en la etapa 1. Este se puede encontrar en el notebook `proyecto1etapa1.ipynb` de la `etapa1`. Se uso el 80% de los datos para entrenar los algoritmos, mientras que el 20% restante se uso para probarlos.
 
 Por otro lado, en el path `Proyecto1-BI/etapa2/back/ejemplo.csv` se encuentra un csv de ejemplo para cuando se busca clasificar una gran cantidad de textos.
 
