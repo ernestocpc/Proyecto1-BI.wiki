@@ -18,12 +18,13 @@ Adicionalmente, se incluyo un archivo .html que contiene un reporte generado por
 * Informe: El informe con los puntos solicitados se puede encontrar en: [Proyecto 1 BI Etapa 2.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/j_nunezc_uniandes_edu_co/EVlf-nlbVFhEt2x7YLAogx8BqEGbgjjrT1wtJcDuyr6wHw?e=0bX2GH). Asimismo, su versión en Word: [Proyecto 1 BI Etapa 2.docx](https://uniandes-my.sharepoint.com/:w:/g/personal/j_nunezc_uniandes_edu_co/ERXcDM6dTsBNp4Hyq0IGdo8B8x100tLuSqvw85VwnXGPDA?e=iaBs4d)
 * Video de resultados: Se puede encontrar tanto en el Padlet como en: [Video Youtube Etapa 2](https://youtu.be/LKvgCPPWFR4)
 * Log: Se creo un registro que almacena las entradas y salidas de la aplicación. En este, se guarda el id de la petición, la fecha, el algoritmo utilizado, el texto que se busca clasificar y el resultado de la clasificación. Este log se encuentra en  `Proyecto1-BI/etapa2/back/log.csv`
+* CSV: En el path `Proyecto1-BI/etapa2/back/ejemplo.csv` se encuentra un csv de ejemplo para cuando se busca clasificar una gran cantidad de textos.
 
 ## **Importante**  
 ### **Etapa 1**
 Si se quiere correr el notebook trabajado, es NECESARIO que se ejecute en un kernel de python 3.8. Esto dado a que la libreria de analisis de texto usada solo funciona con dicha versión (ConTexto de Colombia). Ademas, se dejo comentado líneas de código que instalan todas las librerias usadas para el notebook. Una ultima aclaracion: algunos algoritmos hacen búsqueda de hiperparámetros, por lo cual se demoran un poco en ejecutarse (1-2 minutos).
 
 ### **Etapa 2**
-Para correr el back ir a `Proyecto1-BI/etapa2/back` y correr el comando `python3.8 -m unicorn main:app --reload`. Es NECESARIO tener una version 3.8 de Python, ya que la aplicación usa de la libreria de Contexto, la cual requiere esta versión. Para instalar contexto y demas librerias en Python 3.8, instalarlas con pip3.8. e.g. `pip3.8 install contexto`. Importante instalar tambien `multipart`: `pip3.8 install python-multipart`. Por otro lado, en el path `Proyecto1-BI/etapa2/back/ejemplo.csv` se encuentra un csv de ejemplo para cuando se busca clasificar una gran cantidad de textos.
+Para correr el back ir a `Proyecto1-BI/etapa2/back` y correr el comando `python3.8 -m unicorn main:app --reload`. Es NECESARIO tener una version 3.8 de Python, ya que la aplicación usa de la libreria de Contexto, la cual requiere esta versión. Para instalar contexto y demas librerias en Python 3.8, instalarlas con pip3.8. e.g. `pip3.8 install contexto`. Otras librerias importantes son: `pip3.8 install "uvicorn[standard]"`, `pip3.8 install scikit-learn`, `pip3.8 install fastapi`.
 
 Para correr el front, ir a `Proyecto1-BI/etapa2/front` y correr el comando `npm install`. Despues de instalar las dependencias, correr el comando `npm start`. La aplicación usa el framework de React. 
